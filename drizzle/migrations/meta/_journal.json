@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796777441879,
+      "tag": "0000_create_dengue_health_wallet",
+      "breakpoints": true
+    }
+  ]
+}

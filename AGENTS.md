@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep all color measurement and classification math in `src/lib/colorUtils.ts` as pure functions so camera and upload flows share the same tested rules.
+- Register the generated PWA worker only through `src/lib/pwa.ts`; preview and development contexts must always unregister it instead.
